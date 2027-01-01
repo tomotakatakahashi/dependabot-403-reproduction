@@ -1,13 +1,13 @@
 {
-  "originHash" : "a5a92327a0e0a811469c37939417f09362c038c135bf547bd1e98636a91ff39e",
+  "originHash" : "9a87ae67828b37fb900f40c0fd44436b546a8a94675b94603fcd2544347339bb",
   "pins" : [
     {
       "identity" : "speech-sdk-spm",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/microsoft/speech-sdk-spm",
       "state" : {
-        "revision" : "bdc4881d2d123902c1a8ef22e8d121302d5a83e9",
-        "version" : "1.53.0"
+        "revision" : "fc43b14201295532fd96c1f70fd9511a218ae97e",
+        "version" : "1.53.2"
       }
     },
     {
